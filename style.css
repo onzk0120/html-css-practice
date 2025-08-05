@@ -9,3 +9,11 @@ header {
   border: 3px dashed red;  /* 境目をはっきりさせる */
   background-color: lightblue;
 }
+
+.heading {
+  border: 3px dashed red;
+}
+
+.main-nav {
+  border: 3px dashed red;
+}
